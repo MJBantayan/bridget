@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Lint
+        run: ruff check bridget tests scripts
+
+      - name: Run tests
+        run: pytest -v
+
+      - name: Generate demo library
+        run: python scripts/generate_demo_library.py
+
+      - name: Smoke-test the CLI in offline demo mode
+        run: python -m bridget.cli scan --folder demo_library --country US --output-dir demo_output --no-lookup

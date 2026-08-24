@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Bridget's pre-commit hook: blocks a commit if any staged file exceeds
+# GitHub's file size limit. This is the actual fix for "upload fails at 99%
+# on one oversized file" -- it fails at `git commit` time, instantly, before
+# any push or network transfer even starts.
+#
+# Installed via `scripts/install-hooks.sh`. Uses only bridget/size_guard.py,
+# which has no third-party dependencies, so this works even without the
+# project's venv active -- any python3 on PATH is enough.
+set -euo pipefail
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "pre-commit: python3 not found on PATH -- skipping size check." >&2
+    exit 0
+fi
+
+cd "$REPO_ROOT"
+python3 -m bridget.size_guard --staged

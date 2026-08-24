@@ -1,0 +1,17 @@
+[
+  {"title": "Pride and Prejudice", "author": "Jane Austen", "first_publish_year": 1813, "source": "Project Gutenberg"},
+  {"title": "Moby-Dick", "author": "Herman Melville", "first_publish_year": 1851, "source": "Project Gutenberg"},
+  {"title": "Frankenstein", "author": "Mary Shelley", "first_publish_year": 1818, "source": "Project Gutenberg"},
+  {"title": "Dracula", "author": "Bram Stoker", "first_publish_year": 1897, "source": "Project Gutenberg"},
+  {"title": "Alice's Adventures in Wonderland", "author": "Lewis Carroll", "first_publish_year": 1865, "source": "Project Gutenberg"},
+  {"title": "The Adventures of Sherlock Holmes", "author": "Arthur Conan Doyle", "first_publish_year": 1892, "source": "Project Gutenberg"},
+  {"title": "A Study in Scarlet", "author": "Arthur Conan Doyle", "first_publish_year": 1887, "source": "Project Gutenberg"},
+  {"title": "A Tale of Two Cities", "author": "Charles Dickens", "first_publish_year": 1859, "source": "Project Gutenberg"},
+  {"title": "The Adventures of Huckleberry Finn", "author": "Mark Twain", "first_publish_year": 1884, "source": "Project Gutenberg"},
+  {"title": "War and Peace", "author": "Leo Tolstoy", "first_publish_year": 1869, "source": "Project Gutenberg"},
+  {"title": "The Picture of Dorian Gray", "author": "Oscar Wilde", "first_publish_year": 1890, "source": "Project Gutenberg"},
+  {"title": "Meditations", "author": "Marcus Aurelius", "first_publish_year": 180, "source": "Project Gutenberg"},
+  {"title": "The Elements", "author": "Euclid", "first_publish_year": -300, "source": "Project Gutenberg"},
+  {"title": "Common Sense", "author": "Thomas Paine", "first_publish_year": 1776, "source": "Project Gutenberg"},
+  {"title": "The Republic", "author": "Plato", "first_publish_year": -375, "source": "Project Gutenberg"}
+]
